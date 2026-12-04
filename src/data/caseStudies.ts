@@ -22,7 +22,7 @@ export const caseStudies: CaseStudy[] = [
     slug: 'endurance-grid',
     href: '/endurance-grid/',
     name: 'Endurance Grid',
-    headline: 'From Idea to $37K in Race Registrations',
+    headline: 'From Idea to $40K in Race Registrations',
     logo: '/images/logo-endurance-grid.png',
     logoHeight: 26,
   },
